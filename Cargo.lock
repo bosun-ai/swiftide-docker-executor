@@ -2259,9 +2259,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -2415,9 +2415,9 @@ checksum = "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292"
 
 [[package]]
 name = "swiftide-agents"
-version = "0.34.0"
+version = "0.35.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d1492bdffb2e719ee1d72dcf6bf1bb845aa797653d744a9a3445dd8c721a578d"
+checksum = "1e1fc7236b9189c0db48deabb935d94e62bc421735b1e9bdc31a32f972f04f7c"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -2445,9 +2445,9 @@ dependencies = [
 
 [[package]]
 name = "swiftide-core"
-version = "0.34.0"
+version = "0.35.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c30457fad41a4e31a7951523fc6ccd597ff90d3d83a9af8ef0279a5325a62b25"
+checksum = "621d59a7920c57d38986bf204011799d04e446750b5df6c1f9f04310b9481aa1"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -2532,9 +2532,9 @@ dependencies = [
 
 [[package]]
 name = "swiftide-indexing"
-version = "0.34.0"
+version = "0.35.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a21b5c62a303c608c57cecccd8a4ca01fdf76760f384850ff83051455ecdd38"
+checksum = "bde0056d7813e19d9a00e63a9cd6868b08aea93184de8549c6213b4b0a79af79"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -2560,9 +2560,9 @@ dependencies = [
 
 [[package]]
 name = "swiftide-macros"
-version = "0.34.0"
+version = "0.35.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d4cb33ea2c5ea3cbb4ce0b352212b370ef0a955b87b279f513b6b1c773dacadb"
+checksum = "2dec597a13cd76011c8c55a8208abb8cbdb3bca8ab56d5d01b4d46f822fede74"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -2578,9 +2578,9 @@ dependencies = [
 
 [[package]]
 name = "swiftide-tasks"
-version = "0.34.0"
+version = "0.35.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "51cea5f7d91c6424721e01327cc7c0c4fa4618749aef15cfe67cad07de696b3c"
+checksum = "15a9f55262caa24eee51db57fcf2cf8b14ed936ff123ca309e9f5c64b74d2716"
 dependencies = [
  "async-trait",
  "dyn-clone",
